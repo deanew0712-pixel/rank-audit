@@ -14,6 +14,5 @@
   "version": "1.0.0",
   "language": "eng",
   "keywords": ["drug response", "benchmarking", "mutation-specific ranking", "reproducibility", "EGFR", "isogenic"],
-  "notes": "Third-party source releases are not relicensed. Source identifiers and hashes are supplied, and archived scored tables support release replay."
+  "notes": "Source code and repository documentation are MIT licensed. Author-curated data are CC BY 4.0 where rights permit. Third-party source releases are not relicensed; source identifiers and hashes are supplied, and archived scored tables support release replay."
 }
-

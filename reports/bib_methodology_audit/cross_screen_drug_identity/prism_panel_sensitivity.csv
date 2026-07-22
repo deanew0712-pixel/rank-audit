@@ -1,0 +1,7 @@
+omitted_drug,n_drugs,n_models,mean_within_model_spearman,analysis_status
+none,5,8,0.7124999999999999,post_result_panel_composition_diagnostic
+afatinib,4,8,0.625,post_result_panel_composition_diagnostic
+dacomitinib,4,8,0.42499999999999993,post_result_panel_composition_diagnostic
+erlotinib,4,8,0.7,post_result_panel_composition_diagnostic
+gefitinib,4,8,0.875,post_result_panel_composition_diagnostic
+osimertinib,4,8,0.85,post_result_panel_composition_diagnostic

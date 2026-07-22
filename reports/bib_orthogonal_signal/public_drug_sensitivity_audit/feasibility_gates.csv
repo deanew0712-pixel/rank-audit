@@ -1,0 +1,4 @@
+gate,passed,observed,threshold
+external_ranking,True,21 models; 4 TKIs; 84 model-drug observations,>=5 models; >=3 TKIs; >=15 model-drug observations
+uncommon_variant,True,3 models; 3 buckets (G719X; L861Q; S768I),>=3 uncommon/PACC models across >=2 buckets
+cross_dataset,False,PRISM not yet audited,>=3 matched TKIs and >=5 models in each source

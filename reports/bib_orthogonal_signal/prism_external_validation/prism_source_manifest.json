@@ -1,0 +1,12 @@
+{
+  "release": "PRISM Repurposing 19Q4, version 4",
+  "article_url": "https://figshare.com/articles/dataset/9393293",
+  "figshare_file_id": "20237739",
+  "figshare_computed_md5": "e629b9d505ad3d6bf65fde96f1c54bee",
+  "curve_file_bytes": 264340589,
+  "curve_file_sha256": "88d1013506e0cd6f191a51c5f3fdd3fb2be54f8afb4e19a5d1f8538e81fbfec8",
+  "preferred_screen": "MTS010 when available; otherwise highest-r2 available screen. This hierarchy uses screen identity and curve-fit quality, not potency magnitude or rank outcome.",
+  "identity_exclusions": {
+    "PC3": "Ambiguous cross-resource identity: CMP/GDSC labels this model PC-3 [JPC-3], whereas PRISM maps PC3_PROSTATE; excluded before response review."
+  }
+}

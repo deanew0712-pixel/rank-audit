@@ -1,0 +1,6 @@
+variant,split,n_paired_programmes,n_laboratory_clusters,n_afatinib_lower_ic50,direction_proportion,median_log10_osimertinib_to_afatinib_ratio
+G719S,development,1,1,1,1.0,2.0225658278987413
+L861Q,development,2,2,2,1.0,1.1264265154899467
+L861Q,validation,2,2,2,1.0,1.1955205098355641
+S768I,development,1,1,1,1.0,1.845098040014257
+S768I,validation,2,2,2,1.0,1.5081717176452338

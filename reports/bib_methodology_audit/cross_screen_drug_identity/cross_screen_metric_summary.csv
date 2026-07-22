@@ -1,0 +1,7 @@
+target_screen,method,n_models,mean_spearman,ci95_lower,ci95_upper,delta_cross_vs_within,delta_cross_vs_within_ci_lower,delta_cross_vs_within_ci_upper
+GDSC2,cross_screen_drug_identity,10,0.5,0.15999999999999998,0.7999999999999999,-0.281056,-0.6599999999999999,0.05999999999999996
+GDSC2,epdri_class_prior,10,0.7840783086353598,0.6702918298980975,0.8854377448471462,,,
+GDSC2,within_screen_drug_identity,10,0.7799999999999999,0.7,0.86,,,
+PRISM,cross_screen_drug_identity,8,0.375,0.05000000000000004,0.675,-0.04677499999999994,-0.5499999999999999,0.5
+PRISM,epdri_class_prior,8,0.38346086443841565,0.06858541225631423,0.6851601597031489,,,
+PRISM,within_screen_drug_identity,8,0.42499999999999993,1.3877787807814457e-17,0.75,,,

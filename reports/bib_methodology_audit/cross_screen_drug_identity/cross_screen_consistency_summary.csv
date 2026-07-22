@@ -1,0 +1,2 @@
+n_models,mean_spearman,minimum_spearman,maximum_spearman,bootstrap_ci95_lower,bootstrap_ci95_upper,interpretation
+7,0.5142857142857143,-0.4,1.0,0.11428571428571431,0.8571428571428571,coarse four-rank distribution; not a reliability coefficient

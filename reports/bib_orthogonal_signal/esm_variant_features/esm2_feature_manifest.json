@@ -1,0 +1,26 @@
+{
+  "model_name": "esm2_t6_8M_UR50D",
+  "fair_esm_version": "2.0.0",
+  "torch_version": "2.8.0",
+  "checkpoint_url": "https://dl.fbaipublicfiles.com/fair-esm/models/esm2_t6_8M_UR50D.pt",
+  "model_frozen": true,
+  "fine_tuned": false,
+  "sequence_header": ">sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo sapiens OX=9606 GN=EGFR PE=1 SV=2",
+  "sequence_length": 1210,
+  "sequence_sha256": "684e2da1f3ef05d0ce90d0aefe9125c6f7e9cdcfeac27ae72ed35243b64a73e8",
+  "window_uniprot_inclusive": [
+    688,
+    1022
+  ],
+  "checkpoint_path": "$TORCH_HOME/checkpoints/esm2_t6_8M_UR50D.pt",
+  "checkpoint_sha256": "46f002a9870c9bdecd0ea887acb1f9a38a6b561e8f8bf8a6990b679b9d31b928",
+  "embedding_dimensions": 640,
+  "evaluable_models": 5,
+  "evaluable_classes": [
+    "classical_like",
+    "pacc",
+    "t790m_like"
+  ],
+  "coverage_gate_passed": true,
+  "non_identifiability_note": "Variant-only features are constant across drugs within a model; predictive value is tested only through a prespecified variant-drug interaction."
+}

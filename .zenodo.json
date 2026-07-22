@@ -1,0 +1,19 @@
+{
+  "title": "RANK-AUDIT: a reproducible workflow for sparse mutation-specific drug-ranking audits",
+  "upload_type": "software",
+  "description": "A staged, versioned workflow for label audit, drug-identity baselines, genotype-specific increment, cross-screen transport, fixed variant-feature sensitivity, programme-level isogenic controls and post-lock falsification. The release includes executable scripts, tests, frozen configurations, curated redistributable inputs, source manifests and a release-replay mode for source datasets that retain their original redistribution terms. The EGFR TKI case study is methodological and does not establish clinical treatment superiority.",
+  "creators": [
+    {"name": "Niu, Niu", "affiliation": "Chinese Academy of Medical Sciences and Peking Union Medical College"},
+    {"name": "Wei, Fang", "affiliation": "Chinese Academy of Medical Sciences and Peking Union Medical College"},
+    {"name": "Wang, Yan", "affiliation": "Chinese Academy of Medical Sciences and Peking Union Medical College"},
+    {"name": "Liu, Hu", "affiliation": "The Third People's Hospital of Shenzhen"},
+    {"name": "Wu, Bin", "affiliation": "Shenzhen University"}
+  ],
+  "access_right": "open",
+  "license": "mit-license",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": ["drug response", "benchmarking", "mutation-specific ranking", "reproducibility", "EGFR", "isogenic"],
+  "notes": "Third-party source releases are not relicensed. Source identifiers and hashes are supplied, and archived scored tables support release replay."
+}
+

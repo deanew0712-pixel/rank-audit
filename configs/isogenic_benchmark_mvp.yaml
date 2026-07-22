@@ -1,0 +1,32 @@
+benchmark_id: EGFR-ISOGENIC-TKI-MVP
+protocol_version: 0.1.0
+frozen_date: 2026-07-22
+development_cutoff: 2020-12-31
+validation_start: 2021-01-01
+primary_system: Ba/F3
+primary_endpoint: cell_viability_IC50
+primary_variants:
+  - G719S
+  - S768I
+  - L861Q
+anchor_variants:
+  - L858R
+  - WT
+primary_drugs:
+  - afatinib
+  - osimertinib
+secondary_drugs:
+  - erlotinib
+  - dacomitinib
+  - furmonertinib
+minimum_independent_programmes_per_edge: 3
+primary_heterogeneity_summaries:
+  - programme_estimates
+  - median
+  - range
+  - median_absolute_deviation
+random_effects_meta_analysis_primary: false
+known_before_freeze:
+  - IASLC furmonertinib Ba/F3 poster programme and its extracted values
+  - bibliographic awareness of published Ba/F3 studies for uncommon EGFR variants
+prospective_eprocess_includes_current_poster: false

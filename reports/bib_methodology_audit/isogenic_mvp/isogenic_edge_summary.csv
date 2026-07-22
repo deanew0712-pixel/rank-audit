@@ -1,0 +1,7 @@
+variant,drug,n_programmes,n_laboratory_clusters,median_ic50_nm,minimum_ic50_nm,maximum_ic50_nm,fold_range,mad_log10_ic50,meets_three_programme_gate
+G719S,afatinib,1,1,1.5,1.5,1.5,1.0,0.0,False
+G719S,osimertinib,3,3,55.4,34.92,158.0,4.524627720504009,0.20043552969489742,True
+L861Q,afatinib,4,3,0.875,0.2,3.6,18.0,0.3979400086720376,True
+L861Q,osimertinib,5,4,13.67,4.5,35.8,7.955555555555555,0.2544598479013078,True
+S768I,afatinib,3,2,1.5,0.7,2.1,3.0000000000000004,0.14612803567823807,True
+S768I,osimertinib,4,3,58.5,48.1,85.5,1.7775467775467775,0.07518191816620234,True

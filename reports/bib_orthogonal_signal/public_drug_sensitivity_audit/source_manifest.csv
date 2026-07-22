@@ -1,0 +1,4 @@
+asset,version,source_url,local_path,bytes,sha256,file_modified_utc
+GDSC2 fitted dose response,GDSC2 27Oct23,https://cmp.cog.sanger.ac.uk/download/GDSC2_fitted_dose_response_27Oct23.xlsx,data/public_drug_sensitivity/gdsc2_27Oct23/GDSC2_fitted_dose_response_27Oct23.xlsx,22112537,0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899,2026-07-20T06:23:44.430000+00:00
+CMP screened compounds,release 8.5,https://cmp.cog.sanger.ac.uk/download/screened_compounds_rel_8.5.csv,data/public_drug_sensitivity/gdsc2_27Oct23/screened_compounds_rel_8.5.csv,46414,d3cbb8b595980b36bf92d54af1da1dd995d2e2ce624c7cc70aacf2a754dce782,2026-07-20T06:20:10.810000+00:00
+CMP mutation summary,20260316,https://cog.sanger.ac.uk/cmp/download/mutations_summary_20260316.zip,data/public_drug_sensitivity/gdsc2_27Oct23/mutations_summary_20260316.zip,534613,7266cd47e96a49785d4c5ff9923f8aa4e31339c1cc8169e5afe45ff0135b7f34,2026-07-20T06:20:17.480000+00:00

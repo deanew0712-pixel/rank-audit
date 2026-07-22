@@ -1,0 +1,20 @@
+[
+  {
+    "gate": "external_ranking",
+    "passed": true,
+    "observed": "21 models; 4 TKIs; 84 model-drug observations",
+    "threshold": ">=5 models; >=3 TKIs; >=15 model-drug observations"
+  },
+  {
+    "gate": "uncommon_variant",
+    "passed": true,
+    "observed": "3 models; 3 buckets (G719X; L861Q; S768I)",
+    "threshold": ">=3 uncommon/PACC models across >=2 buckets"
+  },
+  {
+    "gate": "cross_dataset",
+    "passed": false,
+    "observed": "PRISM not yet audited",
+    "threshold": ">=3 matched TKIs and >=5 models in each source"
+  }
+]

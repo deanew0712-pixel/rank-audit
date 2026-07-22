@@ -1,0 +1,16 @@
+{
+  "source_count": 1,
+  "evaluable_mutant_constructs": 13,
+  "observed_furmonertinib_lower_ic50_count": 13,
+  "frozen_prior_furmonertinib_preferred_count": 0,
+  "pairwise_direction_concordant_count": 0,
+  "median_furmonertinib_fold_lower_ic50": 3.9090909090909096,
+  "range_furmonertinib_fold_lower_ic50": [
+    2.203125,
+    6.463157894736842
+  ],
+  "inferential_test_performed": false,
+  "reason_no_p_value": "All constructs derive from one conference-poster experimental program and are not treated as independent external studies.",
+  "event_state": "quarantine",
+  "update_rule": "Retain the frozen release unchanged; quarantine superiority language for the affected comparison and evaluate any successor prospectively."
+}

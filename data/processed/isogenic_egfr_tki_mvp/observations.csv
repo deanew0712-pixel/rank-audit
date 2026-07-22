@@ -1,0 +1,33 @@
+programme_id,source_variant,variant_normalized,source_drug,drug_normalized,endpoint,value_original,unit_original,ic50_nm,censoring,anchor_type,source_locator,extraction_method,verification_status,notes
+BANNO_2016_CAS,L858R,L858R,Afatinib,afatinib,cell_viability_IC50,0.2,nM,0.2,none,L858R,Table 1 L858R row,reported_table,double_checked,Mean of triplicate experiments
+BANNO_2016_CAS,L861Q,L861Q,Afatinib,afatinib,cell_viability_IC50,0.5,nM,0.5,none,L858R,Table 1 L861Q row,reported_table,double_checked,Mean of triplicate experiments
+BANNO_2016_CAS,S768I,S768I,Afatinib,afatinib,cell_viability_IC50,0.7,nM,0.7,none,L858R,Table 1 S768I row,reported_table,double_checked,Mean of triplicate experiments
+BANNO_2016_CAS,L858R,L858R,Osimertinib,osimertinib,cell_viability_IC50,2.5,nM,2.5,none,L858R,Table 1 L858R row,reported_table,double_checked,Mean of triplicate experiments
+BANNO_2016_CAS,L861Q,L861Q,Osimertinib,osimertinib,cell_viability_IC50,9,nM,9,none,L858R,Table 1 L861Q row,reported_table,double_checked,Mean of triplicate experiments
+BANNO_2016_CAS,S768I,S768I,Osimertinib,osimertinib,cell_viability_IC50,49,nM,49,none,L858R,Table 1 S768I row,reported_table,double_checked,Mean of triplicate experiments
+MASUZAWA_2017_ONCOTARGET,L858R,L858R,afatinib,afatinib,cell_viability_IC50,0.6,nM,0.6,none,L858R,Table 1 L858R row,reported_table,double_checked,Stable transductant MTS assay
+MASUZAWA_2017_ONCOTARGET,G719S,G719S,afatinib,afatinib,cell_viability_IC50,1.5,nM,1.5,none,L858R,Table 1 G719S row,reported_table,double_checked,Stable transductant MTS assay
+MASUZAWA_2017_ONCOTARGET,L861Q,L861Q,afatinib,afatinib,cell_viability_IC50,3.6,nM,3.6,none,L858R,Table 1 L861Q row,reported_table,double_checked,Stable transductant MTS assay
+MASUZAWA_2017_ONCOTARGET,L858R,L858R,osimertinib,osimertinib,cell_viability_IC50,6.2,nM,6.2,none,L858R,Table 1 L858R row,reported_table,double_checked,Stable transductant MTS assay
+MASUZAWA_2017_ONCOTARGET,G719S,G719S,osimertinib,osimertinib,cell_viability_IC50,158,nM,158,none,L858R,Table 1 G719S row,reported_table,double_checked,Stable transductant MTS assay
+MASUZAWA_2017_ONCOTARGET,L861Q,L861Q,osimertinib,osimertinib,cell_viability_IC50,35.8,nM,35.8,none,L858R,Table 1 L861Q row,reported_table,double_checked,Stable transductant MTS assay
+SHI_2023_APSB,S768I,S768I,Afatinib,afatinib,cell_viability_IC50,2.10,nmol/L,2.10,none,none,Supporting Table S2 Ba/F3 S768I row,supplement_data,double_checked,Mean +/- SD from at least two experiments
+SHI_2023_APSB,L861Q,L861Q,Afatinib,afatinib,cell_viability_IC50,1.25,nmol/L,1.25,none,none,Supporting Table S2 Ba/F3 L861Q row,supplement_data,double_checked,Mean +/- SD from at least two experiments
+SHI_2023_APSB,G719S,G719S,Afatinib,afatinib,cell_viability_IC50,<0.51,nmol/L,0.51,left,none,Supporting Table S2 Ba/F3 G719S row,supplement_data,double_checked,Left-censored; not treated as exact in summaries
+SHI_2023_APSB,S768I,S768I,Osimertinib,osimertinib,cell_viability_IC50,48.10,nmol/L,48.10,none,none,Supporting Table S2 Ba/F3 S768I row,supplement_data,double_checked,Mean +/- SD from at least two experiments
+SHI_2023_APSB,L861Q,L861Q,Osimertinib,osimertinib,cell_viability_IC50,13.67,nmol/L,13.67,none,none,Supporting Table S2 Ba/F3 L861Q row,supplement_data,double_checked,Mean +/- SD from at least two experiments
+SHI_2023_APSB,G719S,G719S,Osimertinib,osimertinib,cell_viability_IC50,34.92,nmol/L,34.92,none,none,Supporting Table S2 Ba/F3 G719S row,supplement_data,double_checked,Mean +/- SD from at least two experiments
+OIKI_2025_CELLS,L858R,L858R,Afatinib,afatinib,cell_viability_IC50,0.39,nM,0.39,none,L858R,Figure 2c L858R row,reported_figure,double_checked,Mean of three experiments
+OIKI_2025_CELLS,G719A,G719A,Afatinib,afatinib,cell_viability_IC50,1.4,nM,1.4,none,L858R,Figure 2c G719A row,reported_figure,double_checked,G719A retained separately from G719S
+OIKI_2025_CELLS,S768I,S768I,Afatinib,afatinib,cell_viability_IC50,1.5,nM,1.5,none,L858R,Figure 2c S768I row,reported_figure,double_checked,Mean of three experiments
+OIKI_2025_CELLS,L861Q,L861Q,Afatinib,afatinib,cell_viability_IC50,0.2,nM,0.2,none,L858R,Figure 2c L861Q row,reported_figure,double_checked,Mean of three experiments
+OIKI_2025_CELLS,L858R,L858R,Osimertinib,osimertinib,cell_viability_IC50,0.2,nM,0.2,none,L858R,Figure 2c L858R row,reported_figure,double_checked,Mean of three experiments
+OIKI_2025_CELLS,G719A,G719A,Osimertinib,osimertinib,cell_viability_IC50,40,nM,40,none,L858R,Figure 2c G719A row,reported_figure,double_checked,G719A retained separately from G719S
+OIKI_2025_CELLS,S768I,S768I,Osimertinib,osimertinib,cell_viability_IC50,68,nM,68,none,L858R,Figure 2c S768I row,reported_figure,double_checked,Mean of three experiments
+OIKI_2025_CELLS,L861Q,L861Q,Osimertinib,osimertinib,cell_viability_IC50,4.5,nM,4.5,none,L858R,Figure 2c L861Q row,reported_figure,double_checked,Mean of three experiments
+MUSIB_2022_IASLC_POSTER,G719S,G719S,Furmonertinib,furmonertinib,cell_viability_IC50,12.4,nM,12.4,none,none,Poster IC50 table G719S row,reported_figure,double_checked,One experimental programme
+MUSIB_2022_IASLC_POSTER,S768I,S768I,Furmonertinib,furmonertinib,cell_viability_IC50,21.6,nM,21.6,none,none,Poster IC50 table S768I row,reported_figure,double_checked,One experimental programme
+MUSIB_2022_IASLC_POSTER,L861Q,L861Q,Furmonertinib,furmonertinib,cell_viability_IC50,3.8,nM,3.8,none,none,Poster IC50 table L861Q row,reported_figure,double_checked,One experimental programme
+MUSIB_2022_IASLC_POSTER,G719S,G719S,Osimertinib,osimertinib,cell_viability_IC50,55.4,nM,55.4,none,none,Poster IC50 table G719S row,reported_figure,double_checked,Comparator in same programme
+MUSIB_2022_IASLC_POSTER,S768I,S768I,Osimertinib,osimertinib,cell_viability_IC50,85.5,nM,85.5,none,none,Poster IC50 table S768I row,reported_figure,double_checked,Comparator in same programme
+MUSIB_2022_IASLC_POSTER,L861Q,L861Q,Osimertinib,osimertinib,cell_viability_IC50,24.56,nM,24.56,none,none,Poster IC50 table L861Q row,reported_figure,double_checked,Comparator in same programme

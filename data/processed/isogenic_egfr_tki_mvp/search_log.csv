@@ -1,0 +1,8 @@
+record_id,query_source,decision,exclusion_reason,full_text_available,system,endpoint,exact_values_available,duplicate_programme_status,notes
+PMID27240419,PubMed and PMC,include_primary,,yes,Ba/F3,cell viability IC50,yes,unique,Development programme
+PMID29285266,PubMed and PMC,include_primary,,yes,Ba/F3,cell viability IC50,yes,unique,Development programme; no S768I
+PMID37425047,PubMed PMC and Europe PMC supplement,include_primary,,yes,Ba/F3,cell viability IC50,yes,unique,Validation programme
+PMID40940797,PubMed PMC and publisher,include_primary,,yes,Ba/F3,cell viability IC50,yes,unique,"Validation programme; author/laboratory overlap with PMID27240419 recorded"
+MUSIB_2022_PP01.11,Retained NACLC poster and journal abstract DOI 10.1016/j.jtho.2022.09.037,include_secondary,"Primary benchmark drugs incompletely covered; retained for temporal challenge",yes,Ba/F3,cell viability IC50,yes,unique,One programme despite 13 construct rows
+PMID35304574,PubMed and PMC,exclude_primary_endpoint,"Pooled barcode competitive-growth response is not conventional individual viability IC50",yes,Ba/F3,"relative abundance/AUC at fixed concentrations",yes,unique,Retained in reporting inventory only
+PMID32820077,Publisher full text,exclude_primary_system,"COS7 phosphorylation IC50 is not Ba/F3 viability IC50",yes,COS7,phospho-EGFR IC50,yes,unique,Eligible only for future secondary-system release

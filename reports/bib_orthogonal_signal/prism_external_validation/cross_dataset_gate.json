@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "matched_tkis": 4,
+  "matched_models": 7,
+  "matched_model_drug_rows": 28,
+  "mean_modelwise_spearman_gdsc_ln_ic50_vs_prism_auc": 0.5142857142857143
+}

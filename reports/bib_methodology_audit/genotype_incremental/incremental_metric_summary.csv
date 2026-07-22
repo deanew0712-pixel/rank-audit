@@ -1,0 +1,7 @@
+screen,method,n_outer_models,mean_spearman,ci95_lower,ci95_upper,delta_interaction_vs_drug_only,delta_ci95_lower,delta_ci95_upper,positive_outer_models_interaction_vs_drug_only
+GDSC2,drug_identity_mean,10,0.7799999999999999,0.7,0.86,,,,
+GDSC2,drug_only_ridge,10,0.7799999999999999,0.7,0.86,,,,
+GDSC2,drug_plus_genotype_interaction,10,0.7799999999999999,0.7,0.86,0.0,0.0,0.0,0.0
+PRISM,drug_identity_mean,8,0.7124999999999999,0.49999999999999994,0.8749999999999999,,,,
+PRISM,drug_only_ridge,8,0.7124999999999999,0.49999999999999994,0.8749999999999999,,,,
+PRISM,drug_plus_genotype_interaction,8,0.8124999999999998,0.6375,0.9374999999999998,0.10061999999999999,0.024687500000000046,0.18749999999999997,5.0

@@ -1,0 +1,7 @@
+{
+  "outer_split": "complete biological model holdout",
+  "inner_split": "grouped biological model cross-validation",
+  "outcome": "within-model centered response utility",
+  "primary_contrast": "drug_plus_genotype_interaction minus drug_only_ridge",
+  "interpretation_boundary": "Failure to detect an increment is not an equivalence claim."
+}

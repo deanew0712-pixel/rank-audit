@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "RANK-AUDIT: a reproducible workflow for sparse mutation-specific drug-ranking audits"
+message: "Please cite the archived software release and its version-specific DOI."
+type: software
+version: 1.0.0
+date-released: 2026-07-23
+authors:
+  - family-names: Niu
+    given-names: Niu
+  - family-names: Wei
+    given-names: Fang
+  - family-names: Wang
+    given-names: Yan
+  - family-names: Liu
+    given-names: Hu
+  - family-names: Wu
+    given-names: Bin
+license: MIT
+keywords:
+  - drug response
+  - benchmarking
+  - mutation-specific ranking
+  - reproducibility
+  - EGFR
+

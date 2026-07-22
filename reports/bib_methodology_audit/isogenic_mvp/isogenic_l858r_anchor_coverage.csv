@@ -1,0 +1,5 @@
+programme_id,split,laboratory_cluster,afatinib,osimertinib,log10_osimertinib_to_afatinib_ratio,paired_l858r_anchor_available,anchor_status
+BANNO_2016_CAS,development,KINDAI_SHARED_AUTHORS,0.2,2.5,1.0969100130080565,True,paired L858R afatinib and osimertinib available
+MASUZAWA_2017_ONCOTARGET,development,KEIO_YASUDA,0.6,6.2,1.0142404391146103,True,paired L858R afatinib and osimertinib available
+OIKI_2025_CELLS,validation,KINDAI_SHARED_AUTHORS,0.39,0.2,-0.29003461136251796,True,paired L858R afatinib and osimertinib available
+SHI_2023_APSB,validation,,,,,False,paired L858R values not reported

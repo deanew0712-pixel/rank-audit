@@ -1,0 +1,41 @@
+{
+  "audit_date_utc": "2026-07-22T01:23:15.954914+00:00",
+  "database": "Europe PMC REST API",
+  "query": "TITLE_ABS:\"drug response prediction\" AND (GDSC OR PRISM OR CCLE OR CTRP) AND FIRST_PDATE:[2019-01-01 TO 2026-07-22] AND OPEN_ACCESS:Y",
+  "search_metadata": {
+    "request_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22drug+response+prediction%22+AND+%28GDSC+OR+PRISM+OR+CCLE+OR+CTRP%29+AND+FIRST_PDATE%3A%5B2019-01-01+TO+2026-07-22%5D+AND+OPEN_ACCESS%3AY&format=json&pageSize=30&resultType=core",
+    "hit_count": 164
+  },
+  "records_returned": 30,
+  "open_fulltexts_retrieved": 30,
+  "term_detection_counts": {
+    "drug_identity_baseline": 1,
+    "whole_model_holdout": 12,
+    "cross_dataset_validation": 20
+  },
+  "interpretation_boundary": "This is a single-reviewer, machine-assisted terminology audit of retrievable open full text. Failure to detect a term is not evidence that the method was absent.",
+  "term_patterns": {
+    "drug_identity_baseline": [
+      "drug[- ]only baseline",
+      "drug identity baseline",
+      "mean drug response",
+      "average (?:response|sensitivity) (?:for|of) each drug",
+      "per[- ]drug mean",
+      "na[i\u00ef]ve drug baseline"
+    ],
+    "whole_model_holdout": [
+      "leave[- ]one[- ]cell[- ]line[- ]out",
+      "leave[- ]cell[- ]line[- ]out",
+      "unseen cell lines",
+      "cell[- ]line[- ]wise split",
+      "grouped (?:cross[- ]validation|split).{0,40}cell line"
+    ],
+    "cross_dataset_validation": [
+      "cross[- ]dataset",
+      "cross[- ]study",
+      "external validation",
+      "trained on (?:the )?GDSC.{0,80}(?:tested|evaluated|validated) on (?:the )?(?:CCLE|CTRP|PRISM)",
+      "trained on (?:the )?(?:CCLE|CTRP|PRISM).{0,80}(?:tested|evaluated|validated) on (?:the )?GDSC"
+    ]
+  }
+}

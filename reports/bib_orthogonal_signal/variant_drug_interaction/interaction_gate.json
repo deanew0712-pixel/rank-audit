@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "rule": "mean Spearman exceeds both frozen EPDRI and LOO-global baselines, with improvement over LOO-global in at least half of outer models",
+  "interaction_mean_spearman": 0.72,
+  "epdri_mean_spearman": 0.7670462766947299,
+  "loo_global_mean_spearman": 0.6799999999999999,
+  "positive_outer_models_vs_loo_global": 1,
+  "n_outer_models": 5,
+  "boltz2_decision": "do_not_run_for_predictive_claim"
+}

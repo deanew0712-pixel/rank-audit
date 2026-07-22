@@ -1,0 +1,3 @@
+comparison,n_models,mean_paired_spearman_difference,paired_difference_ci95_lower,paired_difference_ci95_upper,two_sided_exact_p
+epdri_class_prior_vs_oncokb_exact,8,0.2784320338515903,0.04595202889930244,0.5102196597243119,0.09375
+epdri_class_prior_vs_loo_global_drug,8,-0.370008964499514,-0.6073043295829691,-0.1106361640256387,0.0390625

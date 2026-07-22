@@ -1,0 +1,28 @@
+{
+  "event_id": "EPDRI-FALS-2026-001",
+  "registered_date": "2026-07-22",
+  "frozen_prior_generated_at": "2026-06-15T03:10:01+00:00",
+  "affected_comparison": "furmonertinib versus osimertinib",
+  "evidence_context": "one post-lock conference-poster Ba/F3 experimental programme",
+  "evaluable_constructs": 13,
+  "observed_furmonertinib_preferred": 13,
+  "frozen_prior_furmonertinib_preferred": 0,
+  "directional_concordance": "0/13",
+  "median_fold_lower_ic50_for_furmonertinib": 3.9090909090909096,
+  "dependency_note": "Constructs share one experimental programme and are not treated as independent studies.",
+  "inferential_p_value": null,
+  "state": "quarantine",
+  "actions": [
+    "retain frozen prior and validation unchanged",
+    "remove prospective superiority language for the affected comparison",
+    "perform dated independent evidence review before constructing a successor prior",
+    "reserve independent evidence for evaluation of any successor version"
+  ],
+  "claim_supported": "The audit detected and localized a coherent post-lock model-data conflict.",
+  "claims_not_supported": [
+    "clinical superiority of furmonertinib",
+    "global invalidity of the EPDRI framework",
+    "validation of a successor prior version"
+  ],
+  "policy": "docs/EPDRI_PRIOR_VERSIONING_AND_FALSIFICATION_POLICY.md"
+}

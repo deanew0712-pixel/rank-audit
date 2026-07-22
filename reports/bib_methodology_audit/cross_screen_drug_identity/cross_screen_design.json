@@ -1,0 +1,15 @@
+{
+  "analysis_date": "2026-07-22",
+  "interpretation": "Cross-screen drug-identity transport estimates platform portability; it is not an intrinsic-potency estimate.",
+  "same_model_excluded_from_source_screen": true,
+  "common_tkis": [
+    "afatinib",
+    "erlotinib",
+    "gefitinib",
+    "osimertinib"
+  ],
+  "target_models": {
+    "GDSC2": 10,
+    "PRISM": 8
+  }
+}

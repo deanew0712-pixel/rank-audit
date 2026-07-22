@@ -4,6 +4,9 @@ message: "Please cite the archived software release and its version-specific DOI
 type: software
 version: 1.0.0
 date-released: 2026-07-23
+doi: 10.5281/zenodo.21498048
+repository-code: "https://github.com/deanew0712-pixel/rank-audit"
+repository-artifact: "https://doi.org/10.5281/zenodo.21498048"
 authors:
   - family-names: Niu
     given-names: Niu
@@ -22,4 +25,3 @@ keywords:
   - mutation-specific ranking
   - reproducibility
   - EGFR
-

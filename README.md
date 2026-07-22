@@ -35,5 +35,8 @@ The outputs are methodological and hypothesis-generating. They do not establish 
 
 ## Citation
 
-Use the version-specific DOI issued for the public release. Citation metadata are provided in `CITATION.cff`.
+Please cite RANK-AUDIT v1.0.0 using the version-specific DOI: https://doi.org/10.5281/zenodo.21498048. Citation metadata are provided in `CITATION.cff`.
 
+## Licensing
+
+Source code and repository documentation are licensed under the MIT License. Author-curated data are licensed under CC BY 4.0 where rights permit. Third-party source releases retain their original terms; see `LICENSE` and the source manifests for details.
